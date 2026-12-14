@@ -1,0 +1,5 @@
+202601|Carlos Mendoza|BSIT 4C|91.00
+202602|Andrea Garcia|BSIT 4C|95.00
+202603|Rafael Aquino|BSIT 4C|96.00
+202604|Sofia Bautista|BSIT 4C|93.00
+202605|Miguel Navarro|BSIT 4C|92.00
