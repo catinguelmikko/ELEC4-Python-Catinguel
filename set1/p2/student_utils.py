@@ -1,4 +1,4 @@
-# Practice example for Mikko Catinguel | IV-BSIT C (verify section)
+ # Practice example for Mikko Catinguel | IV-BSIT C (verify section)
 # P2 - Custom module | December 11, 2026
 # AI-assisted learning example: ChatGPT. Study, adapt and test independently.
 
