@@ -1,50 +1,72 @@
-# ELEC 4 – Python – Set 1
+# ELEC4 – Python Programming
 
-Practice workspace for Mikko Catinguel. Section assumed IV-BSIT C; verify before use.
+**Name:** Mikko Catinguel  
+**Section:** IV-BSIT C  
+**Course:** ELEC 4 – Python Programming
 
-AI-assisted examples for study, not completed individual submission. Adapt, understand, test and document your own work.
+## Set 1 – Self-Paced Activities
 
-## Activities
+### P1 – Student Grade Calculator
 
-### [p1](set1/p1) — Functions
+A Python program that calculates the average, highest and lowest grades and determines whether a student passed or failed.
 
-Run from repository root:
+[Source Code](set1/p1/)
 
-```powershell
-python set1/p1/p1_grade_calculator.py
-```
+**Run command:**
 
-Add a real screenshot from your own run in `set1/p1/screenshots/` and embed it here after saving it.
+`python set1/p1/p1_grade_calculator.py`
 
-### [p2](set1/p2) — Custom modules
+**Screenshot:**
 
-Run from repository root:
+![P1 Output](set1/p1/screenshots/01_passed_result.png)
 
-```powershell
-python set1/p2/p2_main.py
-```
+### P2 – Custom Modules
 
-Add a real screenshot from your own run in `set1/p2/screenshots/` and embed it here after saving it.
+A student grade reporting program that uses a custom Python module containing reusable functions.
 
-### [p3](set1/p3) — Lists and sets
+[Source Code](set1/p2/)
 
-Run from repository root:
+**Run command:**
 
-```powershell
-python set1/p3/p3_record_manager.py
-```
+`python set1/p2/p2_main.py`
 
-Add a real screenshot from your own run in `set1/p3/screenshots/` and embed it here after saving it.
+**Screenshot:**
 
-### [p4](set1/p4) — Exceptions
+![P2 Output](set1/p2/screenshots/01_passed_grade_report.png)
 
-Run from repository root:
+### P3 – Lists and Sets
 
-```powershell
-python set1/p4/p4_exceptions.py
-```
+A student record management program that supports adding, removing, searching and displaying student names while preventing duplicate records.
 
-Add a real screenshot from your own run in `set1/p4/screenshots/` and embed it here after saving it.
+[Source Code](set1/p3/)
 
-## Reference
-Bro Code Python Full Course: https://www.youtube.com/watch?v=ix9cRaBkVe0
+**Run command:**
+
+`python set1/p3/p3_record_manager.py`
+
+**Screenshot:**
+
+![P3 Output](set1/p3/screenshots/04_display_students.png)
+
+### P4 – Exception Handling
+
+A Python program that handles invalid numeric inputs, division by zero and missing files.
+
+[Source Code](set1/p4/)
+
+**Run commands:**
+
+`cd set1/p4`
+
+`python p4_exceptions.py`
+
+**Screenshot:**
+
+![P4 Output](set1/p4/screenshots/01_successful_division.png)
+
+## Technologies Used
+
+- Python
+- Visual Studio Code
+- Git
+- GitHub
